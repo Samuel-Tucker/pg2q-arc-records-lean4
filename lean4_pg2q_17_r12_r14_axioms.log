@@ -1,0 +1,22 @@
+=== PG2qArc17r12n185.lean ===
+HOST: linux-x86_64-lean4
+LEAN: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256: c8028c904ec99357cee5809b7777ef86bbdbd99e2ae6ba0c6b056ddaf17a0684  /tmp/PG2qArc17r12n185.lean
+UTC: 2026-11-28T01:39:28Z
+'PG2qArc17r12n185.allLines_card_and_canonical' does not depend on any axioms
+'PG2qArc17r12n185.arcPts_nodup_and_len' does not depend on any axioms
+'PG2qArc17r12n185.arcPts_all_lines_le_r' does not depend on any axioms
+'PG2qArc17r12n185.arcPts_exact_line_spectrum' does not depend on any axioms
+'PG2qArc17r12n185.arcPts_code_min_distance' does not depend on any axioms
+EXIT=0
+=== PG2qArc17r14n222.lean ===
+HOST: linux-x86_64-lean4
+LEAN: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256: c9ee0a865849d925bbed1efe866b6fe5dadd27b7350e5913a668a8729bb28a23  /tmp/PG2qArc17r14n222.lean
+UTC: 2026-11-28T01:40:32Z
+'PG2qArc17r14n222.allLines_card_and_canonical' does not depend on any axioms
+'PG2qArc17r14n222.arcPts_nodup_and_len' does not depend on any axioms
+'PG2qArc17r14n222.arcPts_all_lines_le_r' does not depend on any axioms
+'PG2qArc17r14n222.arcPts_exact_line_spectrum' does not depend on any axioms
+'PG2qArc17r14n222.arcPts_code_min_distance' does not depend on any axioms
+EXIT=0

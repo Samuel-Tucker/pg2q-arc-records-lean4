@@ -1,0 +1,10 @@
+HOST: linux-x86_64-lean4
+LEAN: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA256: ecf36b4218b8f11d4145e313cbde6d26831c2e07f67e765d720c5763d5fb8a4e  /tmp/PG2qArc17r8n115.lean
+UTC: 2026-11-28T01:32:47Z
+'PG2qArc17r8n115.allLines17_card_and_canonical' does not depend on any axioms
+'PG2qArc17r8n115.arc115_nodup_and_len' does not depend on any axioms
+'PG2qArc17r8n115.arc115_all_307_lines_le_8' does not depend on any axioms
+'PG2qArc17r8n115.arc115_exact_line_spectrum' does not depend on any axioms
+'PG2qArc17r8n115.arc115_code_min_distance_107' does not depend on any axioms
+EXIT=0
